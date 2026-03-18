@@ -1,0 +1,7 @@
+{
+  "name": "Remix: MedPlantAI",
+  "description": "An advanced medicinal plant identification and therapeutic guide powered by Gemini AI. Features vision-based identification, detailed herbal analysis, and a specialized medical chatbot.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
